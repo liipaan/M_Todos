@@ -20,7 +20,7 @@ export const getTodos = query({
     }
  })
  export const ToggleTodo= mutation({
-    args:{id:v.id("todos"),isCompleted:v.boolean()},
+    args:{id:v.id("todos")},
     handler:async(ctx,args)=>{
      const todo = await ctx.db.get(args.id);
      if(!todo){
